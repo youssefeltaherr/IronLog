@@ -6,7 +6,7 @@
   <title>IronLog — Splits, PRs, Charts &amp; Goals</title>
   <meta name="description" content="Kintsugi-inspired Indigo, Celadon, and Gold gym tracker with custom splits, PR detection, strength charts, goals, and achievements." />
   <meta name="theme-color" content="#092742" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23092742%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2714%27 fill=%27%23D2FA00%27/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23092742%27/%3E%3Crect x=%2710%27 y=%2722%27 width=%276%27 height=%2720%27 rx=%272.5%27 fill=%27%23D2FA00%27/%3E%3Crect x=%2718%27 y=%2716%27 width=%277%27 height=%2732%27 rx=%273%27 fill=%27%23D2FA00%27/%3E%3Crect x=%2725%27 y=%2729%27 width=%2714%27 height=%276%27 rx=%272%27 fill=%27%23FEFFFA%27/%3E%3Crect x=%2739%27 y=%2716%27 width=%277%27 height=%2732%27 rx=%273%27 fill=%27%23D2FA00%27/%3E%3Crect x=%2748%27 y=%2722%27 width=%276%27 height=%2720%27 rx=%272.5%27 fill=%27%23D2FA00%27/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -296,7 +296,15 @@
   <header class="sticky top-0 z-30 border-b border-celadon/15 bg-[#092742]">
     <div class="mx-auto flex max-w-2xl items-center justify-between px-4 py-3">
       <div class="flex items-center gap-2.5">
-        <span class="h-2 w-2 rounded-full bg-gold shadow-[0_0_10px_#D2FA00]"></span>
+        <span class="flex h-8 w-8 items-center justify-center rounded-xl border border-gold/45 bg-indigoCard shadow-[0_0_14px_rgba(210,250,0,0.22)]">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="8" width="2.6" height="8" rx="1.1" fill="#D2FA00"/>
+            <rect x="5.4" y="5.5" width="3" height="13" rx="1.2" fill="#D2FA00"/>
+            <rect x="8.4" y="10.7" width="7.2" height="2.6" rx="1" fill="#FEFFFA"/>
+            <rect x="15.6" y="5.5" width="3" height="13" rx="1.2" fill="#D2FA00"/>
+            <rect x="19.4" y="8" width="2.6" height="8" rx="1.1" fill="#D2FA00"/>
+          </svg>
+        </span>
         <span class="font-editorial text-2xl font-bold uppercase tracking-[0.14em] text-celadon leading-none">IRONLOG</span>
       </div>
 
